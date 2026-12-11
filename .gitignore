@@ -1,0 +1,8 @@
+.venv/
+models/
+hfcache/
+logs/
+results_pilot/
+__pycache__/
+*.pyc
+.DS_Store

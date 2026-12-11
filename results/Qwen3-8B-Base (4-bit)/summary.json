@@ -1,0 +1,47 @@
+{
+  "belebele_tr": {
+    "score": 0.79,
+    "n": 200,
+    "sec": 881.4
+  },
+  "turkishmmlu_history": {
+    "score": 0.67,
+    "n": 100,
+    "sec": 286.5
+  },
+  "turkishmmlu_geography": {
+    "score": 0.69,
+    "n": 100,
+    "sec": 213.9
+  },
+  "turkishmmlu_religion_and_ethics": {
+    "score": 0.78,
+    "n": 100,
+    "sec": 422.1
+  },
+  "turkishmmlu_turkish_language_and_literature": {
+    "score": 0.49,
+    "n": 100,
+    "sec": 323.2
+  },
+  "turblimp": {
+    "score": 0.9125,
+    "n": 640,
+    "sec": 390.9
+  },
+  "gsm8k_tr": {
+    "score": 0.6,
+    "n": 100,
+    "sec": 1247.6
+  },
+  "xquad_tr": {
+    "score": 0.7098252024663787,
+    "n": 150,
+    "sec": 820.4
+  },
+  "translation_en_tr": {
+    "score": 0.47222471140493816,
+    "n": 50,
+    "sec": 842.1
+  }
+}
