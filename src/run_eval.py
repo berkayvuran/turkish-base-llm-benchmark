@@ -127,7 +127,7 @@ class Runner:
             rec = {"id": it["id"], "gold": it["gold"], "pred": pred.strip(), "raw": raw, "boundary_ok": ok}
             if task["metric"] == "exact":
                 rec["extracted"] = T.gsm_extract(pred)
-                rec["score"] = int(rec["extracted"] == it["gold"])
+                rec["score"] = T.gsm_match(pred, it["gold"])
             elif task["metric"] == "squad":
                 f1, em = T.squad_f1(pred.strip(), it["gold"])
                 rec["f1"], rec["em"], rec["score"] = f1, em, f1

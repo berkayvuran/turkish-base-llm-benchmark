@@ -98,14 +98,28 @@ def gsm8k_tr(n, k=5):
     }
 
 def gsm_gold(answer):
-    return answer.split("####")[-1].strip().replace(",", "").replace(".", "")
+    return answer.split("####")[-1].strip()
 
 NUM_RE = re.compile(r"-?\d[\d.,]*")
 def gsm_extract(text):
+    """The number after '####', else the last number in the text (as written)."""
     m = re.search(r"####\s*(-?[\d.,]+)", text)
     s = m.group(1) if m else (NUM_RE.findall(text) or [""])[-1]
-    s = s.strip().rstrip(".").replace(".", "").replace(",", "")
-    return s
+    return s.strip().rstrip(".,")
+
+def gsm_num(s):
+    """Parse a number as written in Turkish or English text: thousands separators dropped, decimal comma allowed."""
+    s = s.strip().replace("$", "").replace("%", "")
+    s = re.sub(r"(?<=\d)[.,](?=\d{3}\b)", "", s)
+    s = s.replace(",", ".")
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+def gsm_match(pred_text, gold):
+    g, p = gsm_num(gold), gsm_num(gsm_extract(pred_text))
+    return int(g is not None and p is not None and abs(g - p) < 1e-6)
 
 # ---------------------------------------------------------------- XQuAD-TR (extractive QA, generation)
 def xquad_tr(n, k=5):

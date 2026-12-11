@@ -71,7 +71,7 @@ Reference model: **Bilge-9B-base (4-bit)**. Scores are means over the same fixed
 | model | score | 95% CI | Δ vs reference | 95% CI of Δ | p |
 |---|---|---|---|---|---|
 | Bilge-9B-base (4-bit) | 0.430 | [0.330, 0.530] | | | |
-| Llama-3.1-8B (4-bit) | 0.270 | [0.190, 0.360] | -0.160 | [-0.260, -0.060] | 0.005 |
+| Llama-3.1-8B (4-bit) | 0.260 | [0.180, 0.350] | -0.170 | [-0.270, -0.070] | 0.001 |
 | Qwen3-8B-Base (4-bit) | 0.600 | [0.500, 0.690] | +0.170 | [+0.070, +0.270] | 0.001 |
 
 ## Translation EN->TR
@@ -89,7 +89,7 @@ Reference model: **Bilge-9B-base (4-bit)**. Scores are means over the same fixed
 | model | Reading comprehension (TR) | Grammar / acceptability (TR) | Turkey-specific knowledge (TR) | Math word problems (TR) | Translation EN->TR |
 |---|---|---|---|---|---|
 | Bilge-9B-base (4-bit) | 0.664 | 0.956 | 0.450 | 0.430 | 0.511 |
-| Llama-3.1-8B (4-bit) | 0.653 | 0.895 | 0.495 | 0.270 | 0.458 |
+| Llama-3.1-8B (4-bit) | 0.653 | 0.895 | 0.495 | 0.260 | 0.458 |
 | Qwen3-8B-Base (4-bit) | 0.750 | 0.912 | 0.657 | 0.600 | 0.472 |
 
 ## TurBLiMP by phenomenon (accuracy)
